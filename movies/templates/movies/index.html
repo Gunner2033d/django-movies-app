@@ -1,0 +1,21 @@
+{% extends 'movies/_base.html' %}
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        {% block content %}
+        <h1>My fav movies</h1>
+        {% if movies %}
+           <ul>
+            {% for movie in movies %}
+            <li>{{ movie|title }}</li>
+            {% endfor %}   
+        </ul>
+        {% else %}
+        <p>There are no movies..</p>
+        {% endif %}
+        {% endblock %}
+    </body>
+</html>

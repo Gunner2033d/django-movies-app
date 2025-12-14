@@ -1,0 +1,8 @@
+{% extends 'movies/_base.html' %}
+<html>
+    {% block content %}
+    <h1>I like potato movies</h1>
+    {% load static %}
+    <img style="width: 200px;" src="{% static 'movies/logo.png' %}" alt="about me logo">
+    {% endblock %}
+</html>
